@@ -12,7 +12,7 @@ Owner: Dr. Tarun Teja Kondraju. Always use the full name. Treat email, LinkedIn 
 - Hand-written text outside the marker comments is never overwritten.
 
 ## What the owner edits
-- Admin editor at `/admin/` (Decap CMS, GitHub login through a Cloudflare helper): home text and pictures, News and Awards, extra papers.
+- Admin editor at `/admin/` (Decap CMS, GitHub login through a Cloudflare helper): home text and pictures, News and Activities, extra papers.
 - News items: `data/news.json`. Gallery photos: `docs/assets/js/gallery.js` (each photo has `category`: Awards, Hackathons, Training-cum-workshops, Conferences, Field visits, Events, people and places).
 - Convert photos before adding them: `python scripts/optimize_images.py SOURCE DEST` (WebP, 2000 px, quality 88).
 

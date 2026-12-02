@@ -47,10 +47,10 @@ collections:
           - { name: about_image_alt, label: "Short description of that picture", widget: string, required: false }
 
   - name: news
-    label: "News and Awards"
+    label: "News and Activities"
     files:
       - name: news
-        label: "News and Awards list"
+        label: "News and Activities list"
         file: data/news.json
         format: json
         fields:

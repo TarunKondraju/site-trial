@@ -15,7 +15,7 @@ hide:
     <a class="md-button" href="projects/">Projects</a>
     <a class="md-button" href="publications/">Publications</a>
     <a class="md-button" href="https://scholar.google.com/citations?user=rPVbmEYAAAAJ">Google Scholar</a>
-    <a class="md-button" href="news/">News</a>
+    <a class="md-button" href="news/">News and Activities</a>
     <a class="md-button" href="contact/">Contact</a>
   </div>
 </div>
@@ -33,7 +33,7 @@ hide:
 <!-- IMPACT:END -->
 
 <!-- NEWS:START -->
-## Latest News
+## Latest News and Activities
 
 <div class="news-item"><img src="assets/uploads/whatsapp-image-2026-12-01-at-10.27.31-pm.jpeg" alt="" loading="lazy"><div class="news-body"><span class="news-date">1 Dec 2026</span><strong>Drone Remote Sensing and Big Data Analytics Lab (ICAR-IARI) won the Best Geospatial Lab award from IIT Bombay</strong><p>On 1 December 2026, the Drone Remote Sensing and Big Data Analytics Lab of the Division of Agricultural Physics, ICAR-Indian Agricultural Research Institute (ICAR-IARI), received the Best Geospatial Lab (National Award) at the National Geospatial Awards 2026 (Edition 03). The ceremony was held at the Convocation Hall, IIT Bombay, as part of the Open Source Geospatial Day celebrations.
 
@@ -43,7 +43,7 @@ The award recognises the lab&#x27;s work in drone remote sensing, big data analy
 <div class="news-item"><div class="news-body"><span class="news-date">5 Nov 2026</span><strong>Training session at the ICAR-CIMMYT international course on conservation agriculture, Karnal</strong><p>Our team contributed a full-day session on precision agriculture platforms and the use of drones in conservation agriculture at the 14th Advanced International Course on Conservation Agriculture and Regenerative Agriculture, jointly organised by ICAR and CIMMYT | BISA. The hands-on session was held at ICAR-CSSRI, Karnal, for early and mid-career scientists and extension professionals from countries of the Global South.</p></div></div>
 <div class="news-item"><img src="assets/images/gallery/AI_for_Good_Hackathon_2026/winners_with_cheques.webp" alt="" loading="lazy"><div class="news-body"><span class="news-date">9 Oct 2026</span><strong><a href="https://www.linkedin.com/posts/hackathon-agrifood-aiforfoodsystems-ugcPost-7514708980602916864-iEpk/" target="_blank" rel="noopener">We won the AI for Good Hackathon on AI for agri-food systems</a></strong><p>Our team took part in the AI for Good Hackathon on AI for agri-food systems, held in Delhi on 8-9 October 2026 and organised with ITU and partners, and won. Thank you to the organisers and to everyone on the team.</p></div></div>
 
-<p><a href="news/">All news and awards &rarr;</a></p>
+<p><a href="news/">All news and activities &rarr;</a></p>
 <!-- NEWS:END -->
 
 ## About Me

@@ -1,4 +1,4 @@
-# News & Awards
+# News and Activities
 
 <div class="news-item"><img src="../assets/uploads/whatsapp-image-2026-12-01-at-10.27.31-pm.jpeg" alt="" loading="lazy"><div class="news-body"><span class="news-date">1 Dec 2026</span><strong>Drone Remote Sensing and Big Data Analytics Lab (ICAR-IARI) won the Best Geospatial Lab award from IIT Bombay</strong><p>On 1 December 2026, the Drone Remote Sensing and Big Data Analytics Lab of the Division of Agricultural Physics, ICAR-Indian Agricultural Research Institute (ICAR-IARI), received the Best Geospatial Lab (National Award) at the National Geospatial Awards 2026 (Edition 03). The ceremony was held at the Convocation Hall, IIT Bombay, as part of the Open Source Geospatial Day celebrations.
 

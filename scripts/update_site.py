@@ -120,7 +120,7 @@ def blocks(site):
         '    <a class="md-button" href="projects/">Projects</a>',
         '    <a class="md-button" href="publications/">Publications</a>',
         f'    <a class="md-button" href="{esc(site.get("scholar_url", ""))}">Google Scholar</a>',
-        '    <a class="md-button" href="news/">News</a>',
+        '    <a class="md-button" href="news/">News and Activities</a>',
         '    <a class="md-button" href="contact/">Contact</a>',
         '  </div>',
         '</div>'])
@@ -141,12 +141,12 @@ def main():
     site = json.loads((ROOT / "data/site.json").read_text(encoding="utf-8"))
     news = load_news()
     (ROOT / "docs/news.md").write_text(
-        "# News & Awards\n\n" + "\n".join(card(i, "../") for i in news) + "\n", encoding="utf-8")
+        "# News and Activities\n\n" + "\n".join(card(i, "../") for i in news) + "\n", encoding="utf-8")
 
     home = ROOT / "docs/index.md"
     hero, impact, about = blocks(site)
-    latest = ("## Latest News\n\n" + "\n".join(card(i) for i in news[:3]) +
-              '\n\n<p><a href="news/">All news and awards &rarr;</a></p>')
+    latest = ("## Latest News and Activities\n\n" + "\n".join(card(i) for i in news[:3]) +
+              '\n\n<p><a href="news/">All news and activities &rarr;</a></p>')
     replace_between(home, "HERO", hero)
     replace_between(home, "IMPACT", impact)
     replace_between(home, "NEWS", latest)
