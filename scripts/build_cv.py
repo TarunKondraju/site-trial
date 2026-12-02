@@ -15,7 +15,8 @@ from reportlab.lib.units import mm
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, ListFlowable, ListItem, HRFlowable
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "docs/assets/TarunKondraju-CV.pdf"
+OUT = ROOT / "private/TarunKondraju-CV.pdf"   # private: never published on the site
+OUT.parent.mkdir(exist_ok=True)
 F, FB, FI = "Times-Roman", "Times-Bold", "Times-Italic"
 
 body = ParagraphStyle("b", fontName=F, fontSize=11, leading=15, alignment=TA_JUSTIFY, spaceAfter=3)
@@ -98,6 +99,9 @@ def main():
 
     site = json.loads((ROOT / "data/site.json").read_text(encoding="utf-8"))
     add("Profile", site["about_text"].split("\n\n"))
+    priv = ROOT / "private/cv_education.md"      # optional: full Education text (with GPA) for the CV only
+    if priv.exists():
+        exp["Education"] = priv.read_text(encoding="utf-8").splitlines()
     for title, lines in exp.items():          # every section of docs/experience.md, in order
         add(title, lines)
 

@@ -117,7 +117,6 @@ def blocks(site):
         f'  <h2>{esc(site["hero_subtitle"])}</h2>',
         f'  <p class="hero-pitch">{esc(site["hero_pitch"])}</p>',
         '  <div class="hero-buttons">',
-        '    <a class="md-button md-button--primary" href="assets/TarunKondraju-CV.pdf" download>Download CV</a>',
         '    <a class="md-button" href="projects/">Projects</a>',
         '    <a class="md-button" href="publications/">Publications</a>',
         f'    <a class="md-button" href="{esc(site.get("scholar_url", ""))}">Google Scholar</a>',
