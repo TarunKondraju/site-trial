@@ -650,7 +650,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
     // Sections shown on the gallery page, in this order. A photo chooses its section
     // with an optional "category" field; photos without one go to the last section.
-    const sectionOrder = ['Awards', 'Hackathons', 'Training-cum-workshops',
+    const sectionOrder = ['Awards', 'Hackathons', 'Career milestones', 'Training-cum-workshops',
                           'Conferences', 'Field visits', 'Events, people and places'];
     const defaultSection = 'Events, people and places';
     const sectionOf = name => albums[name][0].category || defaultSection;
