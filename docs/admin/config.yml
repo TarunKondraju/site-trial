@@ -5,7 +5,7 @@ backend:
   name: github
   repo: TarunKondraju/site-trial
   branch: main
-  # base_url: https://YOUR-OAUTH-PROXY.workers.dev   # <- fill in after the one-time setup
+  base_url: https://sveltia-cms-auth.tarun-kondraju.workers.dev
 
 # New uploads go here. "Choose an image" also lists everything already in this folder.
 media_folder: docs/assets/uploads
