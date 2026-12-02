@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function() {
         "date": "2026-12-01",
         "place": "IIT Bombay",
         "event": "National Geospatial Awards 2026",
-        "category": "Awards and recognition",
+        "category": "Awards",
         "name": "Best Geospatial Lab (National Award)"
     },
     {
@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function() {
         "date": "2026-12-01",
         "place": "IIT Bombay",
         "event": "National Geospatial Awards 2026",
-        "category": "Awards and recognition",
+        "category": "Awards",
         "name": "National Geospatial Enabler Award to ICAR-IARI"
     },
     {
@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", function() {
         "date": "2026-12-01",
         "place": "IIT Bombay",
         "event": "National Geospatial Awards 2026",
-        "category": "Awards and recognition",
+        "category": "Awards",
         "name": "Receiving the award on stage"
     },
     {
@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", function() {
         "date": "2026-12-01",
         "place": "IIT Bombay",
         "event": "National Geospatial Awards 2026",
-        "category": "Awards and recognition",
+        "category": "Awards",
         "name": "At the awards ceremony"
     },
     {
@@ -642,7 +642,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
     // Sections shown on the gallery page, in this order. A photo chooses its section
     // with an optional "category" field; photos without one go to the last section.
-    const sectionOrder = ['Awards and recognition', 'Hackathons', 'Training-cum-workshops',
+    const sectionOrder = ['Awards', 'Hackathons', 'Training-cum-workshops',
                           'Conferences', 'Field visits', 'Events, people and places'];
     const defaultSection = 'Events, people and places';
     const sectionOf = name => albums[name][0].category || defaultSection;
