@@ -1,0 +1,59 @@
+# Experience & Education
+
+## Work Experience
+
+**ICAR – Indian Agricultural Research Institute (IARI), Division of Agricultural Physics, New Delhi** | *Research Associate (Post-Doctoral)* | Feb 2022 - Present
+
+* Conceived and built **PUSAECMS**, a Google Earth Engine application for near-real-time, field-to-regional crop health monitoring using vegetation, water and composite indices plus physically based biophysical variable retrieval (LAI, canopy chlorophyll).
+* Developed further decision-support tools: **PUSA eCMS Desktop** (multi-cloud Sentinel-2 streaming with LAI/CCC/CWC retrieval), **PUSAMIA / EdgeProcessing** (real-time onboard multispectral processing and urea requirement mapping), **VASUDHA** (soil health from VNIR/SWIR and FTIR-MIR spectra) and **PAUDHA** (crop health analytics from spectroradiometer data).
+* Plan and execute UAV missions carrying RGB, multispectral, hyperspectral and thermal sensors, and process the imagery end-to-end into analysis-ready crop trait maps.
+* Retrieve crop traits (LAI, chlorophyll, nitrogen) using machine learning, Gaussian process regression and hybrid radiative-transfer models, scaling from proximal to UAV to Sentinel-2.
+* Developed cloud-based soil moisture mapping from Sentinel-1 SAR on Google Earth Engine.
+* Co-supervise research scholars and serve as an invited resource person for ICAR drone-technology training programmes.
+
+**AvakAza Geoscience and Research Technologies** | *GIS Research Consultant & Trainer (Part-time)* | Oct 2020 - Oct 2021
+
+* Designed and delivered online training in ArcGIS and QGIS for professionals and students from diverse backgrounds.
+* Provided GIS research consultancy alongside training delivery.
+
+**IIIT Hyderabad, Lab for Spatial Informatics** | *Senior Research Fellow, Research Assistant, & Teaching Assistant* | Jan 2013 - Feb 2022
+
+* **Senior Research Fellow** (Nov 2021 - Feb 2022): DST-funded project on satellite-based water quality (chlorophyll-a) monitoring of the Bhadra and Tungabhadra reservoirs using Sentinel-2 and Google Earth Engine.
+* **Doctoral research** (Jan 2013 - Nov 2021): modelled nutrient contamination and water quality in Nagarjuna Sagar Reservoir using Landsat and Sentinel-2 time series, coupled with SWAT watershed modelling.
+* **Research Assistant**: Western Ghats-APN Project under the OSGeo organization; capacity building of faculty members from institutions across India.
+* **Teaching Assistant**: classes and tutorials for undergraduate, graduate and research students on remote sensing data applications, vector and raster processing, GIS spatial analysis, GeoServer and Web-GIS.
+
+## Education
+
+* **Ph.D. in Spatial Informatics** | *International Institute of Information Technology, Hyderabad* | 2013 - 2021 | GPA: 7.67
+    * **Thesis:** Water Quality in Inland Water Bodies and Its Interaction with Land Use.
+* **M.Tech. in Energy and Environmental Engineering** | *Vellore Institute of Technology* | 2010 - 2012 | GPA: 7.68
+* **B.Tech. in Biotechnology** | *St. Martin's Engineering College, Hyderabad* | 2006 - 2010 | 62.85%
+
+## Invited Talks & Resource Person Roles
+
+* **Guest Lecture:** UAV Mission Planning, Data Acquisition (RGB, Multispectral, Hyperspectral, Thermal) and Analytics for Precision Agriculture – Invited Speaker (18 Dec 2025).
+* **Training-cum-Workshop on Drone Technology and Its Application** – ICAR-CIFRI, Barrackpore & ICAR-IARI, New Delhi – Invited Speaker on drone-based imaging spectrometry for precision agriculture (11 Dec 2024).
+* **Training Programme on Drone Technology & Its Applications in Agriculture** – for scientists, academicians, research scholars and PG/Ph.D. students – Invited Resource Person; delivered a lecture and wrote an 8-page training manual chapter (2–3 Dec 2024).
+
+## International Trainings Attended
+
+* **Training, Validation and Application of Remote Sensing Products in Ecology and Environment for BRICS Countries** – BRICS remote sensing institutions (May 2022).
+* **Principles of Ocean Remote Sensing and Its Applications** – ITCOocean & INCOIS, Hyderabad (Jul 2021).
+
+## Technical Skills
+
+* **Programming & Development:** Python (PySide6/PyQt6 desktop apps, OpenCV, Rasterio, Shapely, PyProj, scikit-learn), JavaScript/TypeScript, Google Earth Engine app development, STAC APIs (Microsoft Planetary Computer, Copernicus Data Space).
+* **Platforms & Software:** Google Earth Engine, ArcGIS, QGIS, ENVI, GeoServer / Web-GIS.
+* **UAV & Photogrammetry:** Mission planning and data acquisition (RGB, multispectral, hyperspectral, thermal); Pix4D, WebODM and self-developed DroneMapper (PySide6, COLMAP, OpenMVS); orthomosaics, DSM/DTM, crop height; LiDAR processing (MicroStation).
+* **Data:** Sentinel-1 SAR, Sentinel-2, Landsat, UAV imagery, field spectroradiometry, FTIR spectra.
+* **Methods:** Machine learning regression, Gaussian process regression, hybrid RTM–ML retrieval, image classification, atmospheric and water-column correction, time-series change analysis, SWAT watershed modelling.
+
+## Products Developed
+
+* **PUSAECMS:** A Google Earth Engine application for near-real-time crop health management using vegetation indices, water indices, engineered composite indices and physically based biophysical variable estimation. Users can perform quantitative analysis and visualize temporal changes in crop health at any location.
+* **PUSA eCMS Desktop:** A multi-backend Python/PyQt6 desktop application that streams Sentinel-2 imagery from Microsoft Planetary Computer, Copernicus Data Space and Google Earth Engine and generates LAI, CCC and CWC maps with Gaussian process regression.
+* **DroneMapper:** An open-source Windows desktop photogrammetry application (Python, PySide6), comparable to Pix4D, that builds point clouds, Digital Surface Models, Digital Terrain Models and multiband orthomosaics from RGB, multispectral and thermal UAV images.
+* **VASUDHA:** An application to monitor soil health (N, P, K, OC, EC and pH) from VNIR/SWIR and MIR spectra generated by a spectroradiometer and FTIR, in real time or in offline mode for large volumes of spectral data.
+* **PAUDHA:** An application to assess crop health from large amounts of spectroradiometer data in real-time or offline mode.
+* **PUSAMIA / EdgeProcessing:** An automated edge-computing pipeline that co-registers and layer-stacks UAV multispectral images and maps crop urea requirement in real time.
