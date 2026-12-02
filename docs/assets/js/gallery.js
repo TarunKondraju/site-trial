@@ -648,30 +648,13 @@ document.addEventListener("DOMContentLoaded", function() {
     albumView.style.display = 'none';
     albumGrid.innerHTML = '';
 
-    // Sections shown on the gallery page, in this order. A photo chooses its section
-    // with an optional "category" field; photos without one go to the last section.
-    const sectionOrder = ['Awards', 'Hackathons', 'Career milestones', 'Training-cum-workshops',
-                          'Conferences', 'Field visits', 'Events, people and places'];
-    const defaultSection = 'Events, people and places';
-    const sectionOf = name => albums[name][0].category || defaultSection;
-    const names = Object.keys(albums).sort((a, b) => {
-      const ia = sectionOrder.indexOf(sectionOf(a)), ib = sectionOrder.indexOf(sectionOf(b));
-      const ra = ia === -1 ? sectionOrder.length : ia, rb = ib === -1 ? sectionOrder.length : ib;
-      return ra - rb || a.localeCompare(b);
-    });
-    let lastSection = null;
+    // Plain grid of albums, no section headings. Newest first, then by name.
+    const dateOf = name => albums[name][0].date || '';
+    const names = Object.keys(albums).sort((x, y) => dateOf(y).localeCompare(dateOf(x)) || x.localeCompare(y));
 
     names.forEach(albumName => {
       const photos = albums[albumName];
       const coverPhoto = photos[0]; // First photo as cover
-      const section = sectionOf(albumName);
-      if (section !== lastSection) {
-        const h = document.createElement('h2');
-        h.className = 'gallery-section';
-        h.textContent = section;
-        albumGrid.appendChild(h);
-        lastSection = section;
-      }
 
       const card = document.createElement('div');
       card.className = 'album-card';

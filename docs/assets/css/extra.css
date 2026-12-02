@@ -286,6 +286,6 @@
 /* Use the full page width on every page, like the home page: no side menus */
 @media screen and (min-width: 60em) {
   .md-sidebar--primary, .md-sidebar--secondary { display: none; }
-  .md-grid { max-width: 80rem; }
-  .md-content__inner { margin-left: 1.5rem; margin-right: 1.5rem; }
+  .md-grid { max-width: none; }
+  .md-content__inner { margin-left: 2rem; margin-right: 2rem; }
 }
