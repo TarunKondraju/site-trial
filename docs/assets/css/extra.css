@@ -285,9 +285,11 @@
 
 /* Use the full page width on every page, like the home page: no side menus */
 @media screen and (min-width: 60em) {
-  .md-sidebar--primary, .md-sidebar--secondary { display: none; }
-  .md-grid { max-width: none; }
-  .md-content__inner { margin-left: 2rem; margin-right: 2rem; }
+  .md-sidebar--primary, .md-sidebar--secondary { display: none !important; width: 0 !important; }
+  .md-main__inner.md-grid, .md-grid { max-width: none !important; }
+  .md-main__inner { margin-left: 0; margin-right: 0; }
+  .md-content { flex: 1 1 100% !important; max-width: none !important; margin: 0 !important; }
+  .md-content__inner { margin-left: 2rem !important; margin-right: 2rem !important; max-width: none !important; }
 }
 
 /* Project cards keep their size and spread evenly across the full width */
