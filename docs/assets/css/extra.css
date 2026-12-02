@@ -331,3 +331,5 @@
 [data-md-color-scheme="slate"] .impact strong { color: #6fe0c8; }
 [data-md-color-scheme="slate"] .audience-card { border-top-color: #2a8c7a; }
 [data-md-color-scheme="slate"] .tl-year, [data-md-color-scheme="slate"] .md-typeset .tl-year { color: #6fe0c8; }
+[data-md-color-scheme="slate"] .news-item { border-left-color: #2a8c7a; }
+[data-md-color-scheme="slate"] .md-typeset h1, [data-md-color-scheme="slate"] .md-typeset h2 { color: #d7f5ee; }
