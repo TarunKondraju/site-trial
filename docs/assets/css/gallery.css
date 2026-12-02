@@ -138,3 +138,13 @@
 .md-main__inner:has(.album-grid) { max-width: 100%; }
 .md-content__inner:has(.album-grid) { margin: 0 clamp(1rem, 4vw, 4rem) 2rem; }
 .md-content__inner:has(.album-grid) .md-content__inner { margin: 0; }
+
+/* Section headings on the gallery page */
+.md-typeset .gallery-section {
+  grid-column: 1 / -1;
+  margin: 1.5rem 0 0.2rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid var(--md-primary-fg-color);
+  font-weight: 700;
+}
+.md-typeset .gallery-section:first-child { margin-top: 0; }

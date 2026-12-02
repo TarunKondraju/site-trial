@@ -4,6 +4,78 @@ document.addEventListener("DOMContentLoaded", function() {
 
   const galleryData = [
     {
+        "src": "/assets/images/gallery/National_Geospatial_Awards_2026/plaque_best_geospatial_lab.webp",
+        "date": "2026-12-01",
+        "place": "IIT Bombay",
+        "event": "National Geospatial Awards 2026",
+        "category": "Awards and recognition",
+        "name": "Best Geospatial Lab (National Award)"
+    },
+    {
+        "src": "/assets/images/gallery/National_Geospatial_Awards_2026/plaque_enabler_award.webp",
+        "date": "2026-12-01",
+        "place": "IIT Bombay",
+        "event": "National Geospatial Awards 2026",
+        "category": "Awards and recognition",
+        "name": "National Geospatial Enabler Award to ICAR-IARI"
+    },
+    {
+        "src": "/assets/images/gallery/National_Geospatial_Awards_2026/award_ceremony_stage.webp",
+        "date": "2026-12-01",
+        "place": "IIT Bombay",
+        "event": "National Geospatial Awards 2026",
+        "category": "Awards and recognition",
+        "name": "Receiving the award on stage"
+    },
+    {
+        "src": "/assets/images/gallery/National_Geospatial_Awards_2026/award_ceremony_speech.webp",
+        "date": "2026-12-01",
+        "place": "IIT Bombay",
+        "event": "National Geospatial Awards 2026",
+        "category": "Awards and recognition",
+        "name": "At the awards ceremony"
+    },
+    {
+        "src": "/assets/images/gallery/AI_for_Good_Hackathon_2026/winners_with_cheques.webp",
+        "date": "2026-10-09",
+        "place": "Delhi",
+        "event": "AI for Good Hackathon 2026",
+        "category": "Hackathons",
+        "name": "Winning teams with cheques"
+    },
+    {
+        "src": "/assets/images/gallery/AI_for_Good_Hackathon_2026/participants_group.webp",
+        "date": "2026-10-09",
+        "place": "Delhi",
+        "event": "AI for Good Hackathon 2026",
+        "category": "Hackathons",
+        "name": "Participants and organisers"
+    },
+    {
+        "src": "/assets/images/gallery/AI_for_Good_Hackathon_2026/inaugural_panel.webp",
+        "date": "2026-10-08",
+        "place": "Delhi",
+        "event": "AI for Good Hackathon 2026",
+        "category": "Hackathons",
+        "name": "Inaugural session"
+    },
+    {
+        "src": "/assets/images/gallery/AI_for_Good_Hackathon_2026/team_presentation.webp",
+        "date": "2026-10-08",
+        "place": "Delhi",
+        "event": "AI for Good Hackathon 2026",
+        "category": "Hackathons",
+        "name": "Team presentation"
+    },
+    {
+        "src": "/assets/images/gallery/AI_for_Good_Hackathon_2026/audience.webp",
+        "date": "2026-10-08",
+        "place": "Delhi",
+        "event": "AI for Good Hackathon 2026",
+        "category": "Hackathons",
+        "name": "Audience"
+    },
+    {
         "src": "/assets/images/gallery/Srisailam_Reservoir/IMG_20190926_164337782.webp",
         "date": "Unknown",
         "place": "Unknown",
@@ -568,9 +640,30 @@ document.addEventListener("DOMContentLoaded", function() {
     albumView.style.display = 'none';
     albumGrid.innerHTML = '';
 
-    Object.keys(albums).sort().forEach(albumName => {
+    // Sections shown on the gallery page, in this order. A photo chooses its section
+    // with an optional "category" field; photos without one go to the last section.
+    const sectionOrder = ['Awards and recognition', 'Hackathons', 'Training-cum-workshops',
+                          'Conferences', 'Field visits', 'Events, people and places'];
+    const defaultSection = 'Events, people and places';
+    const sectionOf = name => albums[name][0].category || defaultSection;
+    const names = Object.keys(albums).sort((a, b) => {
+      const ia = sectionOrder.indexOf(sectionOf(a)), ib = sectionOrder.indexOf(sectionOf(b));
+      const ra = ia === -1 ? sectionOrder.length : ia, rb = ib === -1 ? sectionOrder.length : ib;
+      return ra - rb || a.localeCompare(b);
+    });
+    let lastSection = null;
+
+    names.forEach(albumName => {
       const photos = albums[albumName];
       const coverPhoto = photos[0]; // First photo as cover
+      const section = sectionOf(albumName);
+      if (section !== lastSection) {
+        const h = document.createElement('h2');
+        h.className = 'gallery-section';
+        h.textContent = section;
+        albumGrid.appendChild(h);
+        lastSection = section;
+      }
 
       const card = document.createElement('div');
       card.className = 'album-card';
