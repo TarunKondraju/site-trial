@@ -289,3 +289,13 @@
   .md-grid { max-width: none; }
   .md-content__inner { margin-left: 2rem; margin-right: 2rem; }
 }
+
+/* Project cards keep their size and spread evenly across the full width */
+.md-typeset .grid:has(> .project-card) {
+  grid-template-columns: repeat(auto-fill, 22rem);
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+@media (max-width: 760px) {
+  .md-typeset .grid:has(> .project-card) { grid-template-columns: 1fr; }
+}
