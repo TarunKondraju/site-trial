@@ -3,7 +3,7 @@
 
 Every JPEG/PNG in docs/assets/uploads larger than 250 KB is limited to 2000 px
 on the long side and saved as WebP (quality 88, visually the same on screen).
-References in data/*.json are updated and the big original is removed only if
+References in data/*.json and the gallery list are updated and the big original is removed only if
 the new file is smaller. Originals stay in the git history.
 """
 import json
@@ -29,7 +29,10 @@ def main():
         if out.stat().st_size >= f.stat().st_size:
             out.unlink()
             continue
-        for j in (ROOT / "data").glob("*.json"):
+        targets = list((ROOT / "data").glob("*.json")) + [ROOT / "docs/assets/data/gallery.json"]
+        for j in targets:
+            if not j.exists():
+                continue
             s = j.read_text(encoding="utf-8")
             if f.name in s:
                 j.write_text(s.replace(f.name, out.name), encoding="utf-8")

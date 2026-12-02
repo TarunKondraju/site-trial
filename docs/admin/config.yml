@@ -66,6 +66,26 @@ collections:
               - { name: image, label: "Picture (optional)", widget: image, required: false, choose_url: false }
               - { name: link, label: "Link (optional)", widget: string, required: false }
 
+  - name: gallery
+    label: "Gallery photos"
+    files:
+      - name: gallery
+        label: "Gallery photos (one row per photo)"
+        file: docs/assets/data/gallery.json
+        format: json
+        fields:
+          - label: "Photos. Photos with the same Album name appear together in one album."
+            name: photos
+            widget: list
+            summary: "{{fields.event}} - {{fields.name}}"
+            add_to_top: true
+            fields:
+              - { name: src, label: "Photo", widget: image, choose_url: false }
+              - { name: event, label: "Album name", widget: string, hint: "Same name = same album, e.g. Training at CIFE Mumbai" }
+              - { name: name, label: "Caption", widget: string, required: false }
+              - { name: date, label: "Date", widget: string, required: false, hint: "YYYY-MM-DD, or just YYYY-MM" }
+              - { name: place, label: "Place", widget: string, required: false }
+
   - name: papers
     label: "Papers"
     files:

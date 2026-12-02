@@ -13,7 +13,7 @@ Owner: Dr. Tarun Teja Kondraju. Always use the full name. Treat email, LinkedIn 
 
 ## What the owner edits
 - Admin editor at `/admin/` (Decap CMS, GitHub login through a Cloudflare helper): home text and pictures, News and Activities, extra papers.
-- News items: `data/news.json`. Gallery photos: `docs/assets/js/gallery.js` (each photo has `category`: Awards, Hackathons, Training-cum-workshops, Conferences, Field visits, Events, people and places).
+- News items: `data/news.json`. Gallery photos: `docs/assets/data/gallery.json` (editable in the admin editor under "Gallery photos": photo, album name, caption, date, place; same album name = same album). `docs/assets/js/gallery.js` only reads that file.
 - Convert photos before adding them: `python scripts/optimize_images.py SOURCE DEST` (WebP, 2000 px, quality 88).
 
 ## CV
