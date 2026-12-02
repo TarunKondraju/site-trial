@@ -616,6 +616,14 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 ];
 
+  // Photo paths start with "/assets/...". Make them work from any site folder
+  // (the real site is at the domain root, the trial copy is in /site-trial/).
+  const scriptTag = document.querySelector('script[src*="gallery.js"]');
+  const siteBase = scriptTag ? scriptTag.src.split('/assets/js/')[0] : '';
+  galleryData.forEach(item => {
+    if (item.src.startsWith('/assets/')) item.src = siteBase + item.src;
+  });
+
   // Group photos by Event (Album)
   const albums = {};
   galleryData.forEach(item => {
